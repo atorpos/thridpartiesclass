@@ -1,0 +1,84 @@
+No more use
+
+pls use 'org.json'
+
+
+
+Please use more latest version: 
+Z:\JavaSources_JDeveloper_12c\thirdparty_classes\JSON\More latest version\json.jar
+
+jar.exe tfv ./json.jar
+     0 Tue Apr 15 04:22:32 GMT+08:00 2014 META-INF/
+    71 Tue Apr 15 04:22:32 GMT+08:00 2014 META-INF/MANIFEST.MF
+  3437 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/CDL.class
+  2439 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/Cookie.class
+  1446 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/CookieList.class
+  2115 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/HTTP.class
+   812 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/HTTPTokener.class
+  8473 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/JSONArray.class
+   594 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/JSONException.class
+  5171 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/JSONML.class
+   199 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/JSONObject$1.class
+   628 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/JSONObject$Null.class
+ 15942 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/JSONObject.class
+   156 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/JSONString.class
+   463 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/JSONStringer.class
+  4652 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/JSONTokener.class
+  3262 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/JSONWriter.class
+  3099 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/Kim.class
+  1275 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/Property.class
+  5834 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/XML.class
+  3840 Tue Apr 15 04:21:54 GMT+08:00 2014 org/json/XMLTokener.class
+
+
+
+jar.exe tfv ./json-rpc-1.0.jar
+     0 Tue Mar 28 15:50:20 GMT+08:00 2006 META-INF/
+   103 Tue Mar 28 15:50:18 GMT+08:00 2006 META-INF/MANIFEST.MF
+     0 Tue Mar 28 15:50:16 GMT+08:00 2006 com/
+     0 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/
+     0 Tue Mar 28 15:50:18 GMT+08:00 2006 com/metaparadigm/jsonrpc/
+  1122 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/AbstractSerializer.class
+  7162 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/ArraySerializer.class
+   535 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/BeanSerializer$BeanData.class
+   548 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/BeanSerializer$BeanSerializerState.class
+  9628 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/BeanSerializer.class
+  2929 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/BooleanSerializer.class
+  4272 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/DateSerializer.class
+  5556 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/DictionarySerializer.class
+   318 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/ErrorInvocationCallback.class
+   765 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/HttpServletRequestArgResolver.class
+   880 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/HttpSessionArgResolver.class
+   442 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/InvocationCallback.class
+  1406 Tue Mar 28 15:50:18 GMT+08:00 2006 com/metaparadigm/jsonrpc/JSONRPCBridge$CallbackData.class
+  1421 Tue Mar 28 15:50:18 GMT+08:00 2006 com/metaparadigm/jsonrpc/JSONRPCBridge$ClassData.class
+  1500 Tue Mar 28 15:50:18 GMT+08:00 2006 com/metaparadigm/jsonrpc/JSONRPCBridge$LocalArgResolverData.class
+  1472 Tue Mar 28 15:50:18 GMT+08:00 2006 com/metaparadigm/jsonrpc/JSONRPCBridge$MethodCandidate.class
+  1044 Tue Mar 28 15:50:18 GMT+08:00 2006 com/metaparadigm/jsonrpc/JSONRPCBridge$MethodKey.class
+  1496 Tue Mar 28 15:50:18 GMT+08:00 2006 com/metaparadigm/jsonrpc/JSONRPCBridge$ObjectInstance.class
+ 26030 Tue Mar 28 15:50:18 GMT+08:00 2006 com/metaparadigm/jsonrpc/JSONRPCBridge.class
+  1096 Tue Mar 28 15:50:18 GMT+08:00 2006 com/metaparadigm/jsonrpc/JSONRPCBridgeServletArgResolver.class
+  2159 Tue Mar 28 15:50:18 GMT+08:00 2006 com/metaparadigm/jsonrpc/JSONRPCResult.class
+  5109 Tue Mar 28 15:50:18 GMT+08:00 2006 com/metaparadigm/jsonrpc/JSONRPCServlet.class
+  9077 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/JSONSerializer.class
+  5674 Tue Mar 28 15:50:18 GMT+08:00 2006 com/metaparadigm/jsonrpc/ListSerializer.class
+   410 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/LocalArgResolveException.class
+   278 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/LocalArgResolver.class
+  5995 Tue Mar 28 15:50:18 GMT+08:00 2006 com/metaparadigm/jsonrpc/MapSerializer.class
+   389 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/MarshallException.class
+  4639 Tue Mar 28 15:50:18 GMT+08:00 2006 com/metaparadigm/jsonrpc/NumberSerializer.class
+   683 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/ObjectMatch.class
+  4483 Tue Mar 28 15:50:18 GMT+08:00 2006 com/metaparadigm/jsonrpc/PrimitiveSerializer.class
+  5078 Tue Mar 28 15:50:18 GMT+08:00 2006 com/metaparadigm/jsonrpc/ReferenceSerializer.class
+   872 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/Serializer.class
+   957 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/SerializerState.class
+  5700 Tue Mar 28 15:50:18 GMT+08:00 2006 com/metaparadigm/jsonrpc/SetSerializer.class
+  3097 Tue Mar 28 15:50:18 GMT+08:00 2006 com/metaparadigm/jsonrpc/StringSerializer.class
+   395 Tue Mar 28 15:50:16 GMT+08:00 2006 com/metaparadigm/jsonrpc/UnmarshallException.class
+     0 Tue Mar 28 15:50:18 GMT+08:00 2006 org/
+     0 Tue Mar 28 15:50:18 GMT+08:00 2006 org/json/
+  8112 Tue Mar 28 15:50:18 GMT+08:00 2006 org/json/JSONArray.class
+   189 Tue Mar 28 15:50:18 GMT+08:00 2006 org/json/JSONObject$1.class
+   878 Tue Mar 28 15:50:18 GMT+08:00 2006 org/json/JSONObject$Null.class
+ 10657 Tue Mar 28 15:50:18 GMT+08:00 2006 org/json/JSONObject.class
+  5210 Tue Mar 28 15:50:18 GMT+08:00 2006 org/json/JSONTokener.class
